@@ -32,4 +32,4 @@ Run your Zigbee network on a Linux router, single-board computer or server. Cont
 - [Zhub and Zigbee2MQTT](https://github.com/spinline/zhub/wiki/Zhub-and-Zigbee2MQTT)
 - [Building from source](https://github.com/spinline/zhub/wiki/Building-from-source)
 
-[Download Zhub](https://github.com/spinline/zhub/releases/tag/v0.2.0) · [Report a problem](https://github.com/spinline/zhub/issues/new/choose) · [Security](https://github.com/spinline/zhub/blob/main/SECURITY.md)
+[Download Zhub](https://github.com/spinline/zhub/releases/latest) · [Report a problem](https://github.com/spinline/zhub/issues/new/choose) · [Security](https://github.com/spinline/zhub/blob/main/SECURITY.md)
